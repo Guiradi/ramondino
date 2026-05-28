@@ -1,0 +1,44 @@
+# Mídias do WhatsApp (privadas, gigantes)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.webp
+*.opus
+*.mp3
+*.wav
+
+# Excecao: o gorila do header (se houver) e screenshots de docs
+!dashboard/public/**/*.png
+!dashboard/public/**/*.jpg
+!dashboard/public/**/*.webp
+
+# Contatos
+*.vcf
+
+# Export original do WhatsApp na raiz (já temos cópia em dashboard/source/)
+/WhatsApp Chat with Projeto RAMON DINO.txt
+
+# Build/deps
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+
+# Logs e env
+*.log
+.env*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Claude
+.claude/

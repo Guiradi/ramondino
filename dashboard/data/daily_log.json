@@ -1,0 +1,5016 @@
+[
+  {
+    "date": "2025-01-02",
+    "people": [
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Marjory"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-01-03",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "Guilherme",
+      "Hektor",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-01-04",
+    "people": [
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Lily",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-01-06",
+    "people": [
+      "Amanda",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Lily",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-01-07",
+    "people": [
+      "Amanda",
+      "Bernardo",
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Lily",
+      "Marjory",
+      "Pedro",
+      "Takata",
+      "Thais"
+    ],
+    "count": 12
+  },
+  {
+    "date": "2025-01-08",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-01-09",
+    "people": [
+      "Amanda",
+      "Carol",
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-01-10",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-01-11",
+    "people": [
+      "Amanda",
+      "Larissa",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-01-12",
+    "people": [
+      "D'Avila",
+      "Thais"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-01-13",
+    "people": [
+      "Amanda",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Marina",
+      "Pedro",
+      "Takata",
+      "Thais"
+    ],
+    "count": 11
+  },
+  {
+    "date": "2025-01-14",
+    "people": [
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Marjory",
+      "Pedro",
+      "Takata",
+      "Thais"
+    ],
+    "count": 10
+  },
+  {
+    "date": "2025-01-15",
+    "people": [
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Marina",
+      "Marjory",
+      "Pedro"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-01-16",
+    "people": [
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Pedro",
+      "Takata",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-01-17",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-01-18",
+    "people": [
+      "Bernardo",
+      "Carol",
+      "Guilherme",
+      "Larissa",
+      "Lily",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-01-19",
+    "people": [
+      "Amanda",
+      "Larissa",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-01-20",
+    "people": [
+      "Amanda",
+      "Carol",
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 10
+  },
+  {
+    "date": "2025-01-21",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Marina",
+      "Marjory",
+      "Thais"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-01-22",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 11
+  },
+  {
+    "date": "2025-01-23",
+    "people": [
+      "Amanda",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Marina",
+      "Marjory",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-01-24",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-01-25",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Takata",
+      "Thais"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-01-26",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Carol",
+      "Guilherme",
+      "Julia",
+      "Lily",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-01-27",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 14
+  },
+  {
+    "date": "2025-01-28",
+    "people": [
+      "Bombonato",
+      "Caio",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Thais"
+    ],
+    "count": 10
+  },
+  {
+    "date": "2025-01-29",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-01-30",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "Guilherme",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 10
+  },
+  {
+    "date": "2025-01-31",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-02-01",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Marina",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-02-02",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Lily",
+      "Marjory"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-02-03",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Marjory",
+      "Pedro",
+      "Takata",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-02-04",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Thais"
+    ],
+    "count": 12
+  },
+  {
+    "date": "2025-02-05",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-02-06",
+    "people": [
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Marina",
+      "Takata",
+      "Thais"
+    ],
+    "count": 10
+  },
+  {
+    "date": "2025-02-07",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Carol",
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-02-08",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-02-09",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-02-10",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Marina",
+      "Marjory"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-02-11",
+    "people": [
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Larissa",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-02-12",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Larissa",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-02-13",
+    "people": [
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-02-14",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-02-15",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-02-16",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Marjory",
+      "Pedro",
+      "Takata",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-02-17",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Marina",
+      "Marjory",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-02-18",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-02-19",
+    "people": [
+      "Caio",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Larissa"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-02-20",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Lily",
+      "Marjory"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-02-21",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-02-22",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Lily",
+      "Marjory"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-02-23",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-02-24",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Takata",
+      "Thais"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-02-25",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 10
+  },
+  {
+    "date": "2025-02-26",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Marina",
+      "Takata",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-02-27",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Larissa",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-02-28",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Marina",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-03-01",
+    "people": [
+      "Amanda",
+      "Larissa",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-03-02",
+    "people": [
+      "Amanda",
+      "Carol",
+      "Hektor",
+      "Larissa",
+      "Lily",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-03-03",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Hektor",
+      "Julia"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-03-04",
+    "people": [
+      "Amanda",
+      "Hektor"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-03-05",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Carol",
+      "Hektor",
+      "Larissa",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-03-06",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-03-07",
+    "people": [
+      "Amanda",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-03-08",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-03-09",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-03-10",
+    "people": [
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-03-11",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-03-12",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Thais"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-03-13",
+    "people": [
+      "Caio",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-03-14",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Marina",
+      "Takata",
+      "Thais"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-03-15",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-03-16",
+    "people": [
+      "Amanda",
+      "Carol",
+      "D'Avila",
+      "Lily",
+      "Takata",
+      "Thais"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-03-17",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-03-18",
+    "people": [
+      "Caio",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-03-19",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-03-20",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Marjory"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-03-21",
+    "people": [
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Marjory"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-03-22",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-03-23",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-03-24",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Marina",
+      "Marjory"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-03-25",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Larissa",
+      "Lily",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-03-26",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Takata",
+      "Thais"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-03-27",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-03-28",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-03-29",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-03-30",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Lily",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-03-31",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-04-01",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 10
+  },
+  {
+    "date": "2025-04-02",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-04-03",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Larissa",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-04-04",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Lily"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-04-05",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Larissa",
+      "Marjory"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-04-06",
+    "people": [
+      "Amanda",
+      "Carol",
+      "Larissa",
+      "Lily",
+      "Marjory"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-04-07",
+    "people": [
+      "Carol",
+      "Guilherme",
+      "Larissa",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-04-08",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 10
+  },
+  {
+    "date": "2025-04-09",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Marjory"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-04-10",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Carol",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Larissa",
+      "Marina",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 12
+  },
+  {
+    "date": "2025-04-11",
+    "people": [
+      "Amanda",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-04-12",
+    "people": [
+      "Amanda",
+      "Carol",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-04-13",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-04-14",
+    "people": [
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-04-15",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Takata",
+      "Thais"
+    ],
+    "count": 10
+  },
+  {
+    "date": "2025-04-16",
+    "people": [
+      "Amanda",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-04-17",
+    "people": [
+      "Amanda",
+      "Carol",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata",
+      "Thais"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-04-18",
+    "people": [
+      "Carol",
+      "Hektor",
+      "Lily"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-04-19",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-04-20",
+    "people": [
+      "Carol",
+      "D'Avila",
+      "Hektor",
+      "Lily"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-04-21",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Julia",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-04-22",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Hektor",
+      "Julia",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-04-23",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Julia",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-04-24",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Hektor",
+      "Takata",
+      "Thais"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-04-25",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-04-26",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-04-27",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-04-28",
+    "people": [
+      "Carol",
+      "D'Avila",
+      "Hektor",
+      "Marina",
+      "Takata",
+      "Thais"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-04-29",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-04-30",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-05-01",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Marjory"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-05-02",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-05-03",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-05-04",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Julia",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-05-05",
+    "people": [
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-05-06",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-05-07",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Lily"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-05-08",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-05-09",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Lily",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-05-10",
+    "people": [
+      "Carol",
+      "D'Avila",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-05-11",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Julia",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-05-12",
+    "people": [
+      "Amanda",
+      "Carol",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-05-13",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-05-14",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-05-15",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-05-16",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-05-17",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-05-18",
+    "people": [
+      "Takata"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-05-19",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Carol",
+      "D'Avila",
+      "Hektor",
+      "Julia",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-05-20",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-05-21",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-05-22",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Julia",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-05-23",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-05-24",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-05-25",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-05-26",
+    "people": [
+      "Bombonato",
+      "D'Avila",
+      "Marina",
+      "Takata",
+      "Thais"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-05-27",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-05-28",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata",
+      "Thais"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-05-29",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-05-30",
+    "people": [
+      "Hektor",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-05-31",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-06-02",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-06-03",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-06-04",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-06-05",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2025-06-06",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Lily",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-06-07",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-06-08",
+    "people": [
+      "Amanda",
+      "Lily",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-06-09",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-06-10",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-06-11",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-06-12",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-06-13",
+    "people": [
+      "D'Avila",
+      "Guilherme",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-06-14",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Julia",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-06-15",
+    "people": [
+      "Amanda",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-06-16",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-06-17",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-06-18",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-06-19",
+    "people": [
+      "Bombonato",
+      "Lily",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-06-20",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-06-21",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-06-22",
+    "people": [
+      "Amanda",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-06-23",
+    "people": [
+      "Lily",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-06-24",
+    "people": [
+      "Amanda",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-06-25",
+    "people": [
+      "Amanda",
+      "Marina",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-06-26",
+    "people": [
+      "Takata"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-06-28",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-06-29",
+    "people": [
+      "Amanda",
+      "Hektor"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-06-30",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-07-01",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-07-02",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Hektor"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-07-03",
+    "people": [
+      "Caio",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-07-04",
+    "people": [
+      "Amanda",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-07-05",
+    "people": [
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-07-06",
+    "people": [
+      "Amanda",
+      "Bernardo",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-07-07",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Hektor"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-07-08",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Hektor"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-07-09",
+    "people": [
+      "Amanda",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-07-10",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-07-11",
+    "people": [
+      "Bernardo"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-07-12",
+    "people": [
+      "Amanda",
+      "Hektor"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-07-13",
+    "people": [
+      "Amanda",
+      "Hektor"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-07-14",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-07-15",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-07-16",
+    "people": [
+      "Amanda",
+      "Bernardo",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Marjory"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-07-17",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-07-18",
+    "people": [
+      "Amanda",
+      "Lily",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-07-19",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Hektor",
+      "Lily"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-07-20",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-07-21",
+    "people": [
+      "Lily",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-07-22",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-07-23",
+    "people": [
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-07-24",
+    "people": [
+      "Hektor",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-07-25",
+    "people": [
+      "Guilherme",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-07-26",
+    "people": [
+      "Guilherme"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-07-27",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-07-28",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-07-29",
+    "people": [
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Marina"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-07-30",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Marina"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-07-31",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-08-02",
+    "people": [
+      "Guilherme"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-08-03",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-08-04",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-08-05",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-08-06",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-08-07",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-08-08",
+    "people": [
+      "Guilherme",
+      "Hektor"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-08-09",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-08-10",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-08-11",
+    "people": [
+      "Amanda",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-08-12",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-08-13",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-08-14",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-08-15",
+    "people": [
+      "Guilherme",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-08-17",
+    "people": [
+      "D'Avila",
+      "Guilherme",
+      "Lily"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-08-18",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-08-19",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Lily"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-08-20",
+    "people": [
+      "Caio",
+      "D'Avila",
+      "Hektor",
+      "Lily",
+      "Marina"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-08-21",
+    "people": [
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Hektor"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-08-22",
+    "people": [
+      "Lily"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-08-23",
+    "people": [
+      "Lily"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-08-24",
+    "people": [
+      "Bombonato"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-08-25",
+    "people": [
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-08-26",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Lily",
+      "Marina"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-08-27",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-08-28",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-08-29",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-08-30",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-08-31",
+    "people": [
+      "Bombonato",
+      "Lily",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-09-01",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-09-02",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-09-03",
+    "people": [
+      "Bombonato",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-09-04",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-09-05",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Lily"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-09-06",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-09-07",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-09-08",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-09-09",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-09-10",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-09-11",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-09-12",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-09-13",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-09-14",
+    "people": [
+      "Bombonato"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-09-15",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-09-16",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-09-17",
+    "people": [
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-09-18",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-09-19",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-09-20",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-09-21",
+    "people": [
+      "Bombonato"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-09-22",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-09-23",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-09-24",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-09-25",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-09-26",
+    "people": [
+      "Marina"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-09-27",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-09-28",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-09-29",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-09-30",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-10-01",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-10-02",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-10-03",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-10-04",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-10-05",
+    "people": [
+      "Amanda",
+      "Bombonato"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-10-06",
+    "people": [
+      "Bombonato",
+      "Guilherme",
+      "Lily",
+      "Marina"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-10-07",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-10-08",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-10-09",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-10-10",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-10-11",
+    "people": [
+      "Bombonato",
+      "Guilherme"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-10-12",
+    "people": [
+      "Bombonato"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-10-13",
+    "people": [
+      "Guilherme",
+      "Hektor"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-10-14",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Marina",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-10-15",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-10-16",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-10-17",
+    "people": [
+      "Guilherme",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-10-18",
+    "people": [
+      "Bombonato",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-10-19",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-10-20",
+    "people": [
+      "Amanda",
+      "Lily",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-10-21",
+    "people": [
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Lily",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-10-22",
+    "people": [
+      "Bombonato",
+      "Lily",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-10-23",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-10-24",
+    "people": [
+      "Guilherme",
+      "Lily",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-10-25",
+    "people": [
+      "Amanda",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-10-26",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Lily",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-10-27",
+    "people": [
+      "Amanda",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-10-28",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Marina",
+      "Pedro"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-10-29",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Lily",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-10-30",
+    "people": [
+      "Bombonato",
+      "Lily",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-10-31",
+    "people": [
+      "Lily"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-11-01",
+    "people": [
+      "Bombonato",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-11-02",
+    "people": [
+      "Takata"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-11-03",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-11-04",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-11-05",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Hektor",
+      "Lily",
+      "Pedro",
+      "Takata",
+      "Thais"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2025-11-06",
+    "people": [
+      "Bombonato",
+      "D'Avila",
+      "Hektor",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-11-07",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Hektor",
+      "Marina",
+      "Pedro"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-11-09",
+    "people": [
+      "Bombonato",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-11-10",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-11-11",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-11-12",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Hektor",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-11-13",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Hektor",
+      "Lily",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2025-11-14",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-11-15",
+    "people": [
+      "Bombonato",
+      "Guilherme",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-11-16",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-11-17",
+    "people": [
+      "Bombonato",
+      "Marina",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-11-18",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-11-19",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-11-20",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-11-21",
+    "people": [
+      "Guilherme",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-11-23",
+    "people": [
+      "Bombonato"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-11-24",
+    "people": [
+      "Hektor"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-11-25",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-11-26",
+    "people": [
+      "Caio",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-11-27",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-11-28",
+    "people": [
+      "Hektor"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-11-29",
+    "people": [
+      "Caio",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-12-01",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-12-02",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-12-03",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-12-04",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-12-05",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-12-06",
+    "people": [
+      "Amanda",
+      "Bombonato"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-12-07",
+    "people": [
+      "Caio",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-12-08",
+    "people": [
+      "Caio",
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-12-09",
+    "people": [
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-12-10",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2025-12-11",
+    "people": [
+      "Marina",
+      "Pedro"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-12-12",
+    "people": [
+      "Hektor",
+      "Pedro"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-12-13",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-12-14",
+    "people": [
+      "Amanda",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-12-15",
+    "people": [
+      "Bombonato",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-12-16",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-12-17",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Hektor",
+      "Marina",
+      "Pedro"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2025-12-18",
+    "people": [
+      "Marina"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-12-19",
+    "people": [
+      "Amanda",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-12-20",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2025-12-22",
+    "people": [
+      "Amanda",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-12-23",
+    "people": [
+      "Amanda",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-12-24",
+    "people": [
+      "Amanda",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-12-26",
+    "people": [
+      "Marina",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-12-27",
+    "people": [
+      "Hektor",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-12-28",
+    "people": [
+      "Hektor",
+      "Marina",
+      "Pedro"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2025-12-29",
+    "people": [
+      "Marina",
+      "Pedro"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2025-12-30",
+    "people": [
+      "Pedro"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2025-12-31",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-01-01",
+    "people": [
+      "Amanda",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-01-02",
+    "people": [
+      "Amanda",
+      "Hílary",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-01-03",
+    "people": [
+      "Caio",
+      "Hektor",
+      "Hílary",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-04",
+    "people": [
+      "Amanda",
+      "Hílary"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-01-05",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-01-06",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-01-07",
+    "people": [
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-08",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-01-09",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Thais"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-10",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-01-11",
+    "people": [
+      "D'Avila",
+      "Thais"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-01-12",
+    "people": [
+      "Caio",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-01-13",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-14",
+    "people": [
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-01-15",
+    "people": [
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-01-16",
+    "people": [
+      "Amanda",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-01-17",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-18",
+    "people": [
+      "Guilherme"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-01-19",
+    "people": [
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-01-20",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-01-21",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-22",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-23",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-24",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-01-25",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-01-26",
+    "people": [
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-01-27",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-01-28",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-29",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-30",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-01-31",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-02-01",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Hílary",
+      "Marina",
+      "Marjory",
+      "Pedro",
+      "Takata",
+      "Thais"
+    ],
+    "count": 12
+  },
+  {
+    "date": "2026-02-02",
+    "people": [
+      "Julia"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-02-06",
+    "people": [
+      "Julia"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-02-07",
+    "people": [
+      "Marjory"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-02-09",
+    "people": [
+      "Bombonato"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-02-12",
+    "people": [
+      "D'Avila",
+      "Marjory"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-02-13",
+    "people": [
+      "Bombonato",
+      "Julia",
+      "Marjory"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-02-16",
+    "people": [
+      "Bombonato",
+      "Marjory"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-02-19",
+    "people": [
+      "Hílary"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-02-20",
+    "people": [
+      "Hílary"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-02-21",
+    "people": [
+      "Bombonato",
+      "Julia",
+      "Marjory"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-02-22",
+    "people": [
+      "Hílary"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-02-23",
+    "people": [
+      "Bombonato",
+      "D'Avila",
+      "Julia"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-02-25",
+    "people": [
+      "D'Avila",
+      "Guilherme"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-02-26",
+    "people": [
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Marjory",
+      "Pedro"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-02-27",
+    "people": [
+      "D'Avila",
+      "Guilherme",
+      "Pedro"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-02-28",
+    "people": [
+      "D'Avila",
+      "Guilherme"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-03-01",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2026-03-02",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Julia",
+      "Marina",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 10
+  },
+  {
+    "date": "2026-03-03",
+    "people": [
+      "Amanda",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-03-04",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Guilherme"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-03-05",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Marina",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 9
+  },
+  {
+    "date": "2026-03-06",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Marina",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2026-03-07",
+    "people": [
+      "Amanda"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-03-08",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2026-03-09",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-03-10",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2026-03-11",
+    "people": [
+      "Bombonato",
+      "Guilherme",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-03-12",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Marina",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2026-03-13",
+    "people": [
+      "D'Avila",
+      "Guilherme",
+      "Marina",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-03-14",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-03-15",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Guilherme"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-03-16",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2026-03-17",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2026-03-18",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2026-03-19",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-03-20",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-03-21",
+    "people": [
+      "Bombonato",
+      "Guilherme",
+      "Hektor"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-03-22",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2026-03-23",
+    "people": [
+      "Amanda",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-03-24",
+    "people": [
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2026-03-25",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marjory",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-03-26",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-03-27",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-03-28",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2026-03-29",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Marina",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-03-30",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-03-31",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-04-01",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Julia",
+      "Marina",
+      "Marjory",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 11
+  },
+  {
+    "date": "2026-04-21",
+    "people": [
+      "Hílary"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-04-25",
+    "people": [
+      "Caio",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-04-26",
+    "people": [
+      "Caio",
+      "Hektor"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-04-27",
+    "people": [
+      "Caio",
+      "Hektor",
+      "Marina"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-04-28",
+    "people": [
+      "Caio"
+    ],
+    "count": 1
+  },
+  {
+    "date": "2026-04-30",
+    "people": [
+      "Caio",
+      "Marina"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-05-01",
+    "people": [
+      "Bombonato",
+      "D'Avila",
+      "Guilherme",
+      "Hílary",
+      "Marina",
+      "Pedro"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-05-02",
+    "people": [
+      "Bombonato",
+      "D'Avila",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-05-03",
+    "people": [
+      "Bombonato",
+      "Caio",
+      "Guilherme",
+      "Hektor"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-05-04",
+    "people": [
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Hílary",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2026-05-05",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-05-06",
+    "people": [
+      "Amanda",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 8
+  },
+  {
+    "date": "2026-05-07",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Marina",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2026-05-08",
+    "people": [
+      "D'Avila",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-05-09",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-05-10",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-05-11",
+    "people": [
+      "Bombonato",
+      "Guilherme",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-05-12",
+    "people": [
+      "Caio",
+      "D'Avila",
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 5
+  },
+  {
+    "date": "2026-05-13",
+    "people": [
+      "Bombonato",
+      "Caio",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 7
+  },
+  {
+    "date": "2026-05-14",
+    "people": [
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-05-15",
+    "people": [
+      "Amanda",
+      "D'Avila",
+      "Guilherme",
+      "Hektor",
+      "Marina",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-05-16",
+    "people": [
+      "Amanda",
+      "Caio",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-05-17",
+    "people": [
+      "Amanda",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-05-18",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Julia"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-05-19",
+    "people": [
+      "Amanda",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-05-20",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 4
+  },
+  {
+    "date": "2026-05-21",
+    "people": [
+      "Amanda",
+      "Bombonato",
+      "Hektor",
+      "Marina",
+      "Pedro",
+      "Takata"
+    ],
+    "count": 6
+  },
+  {
+    "date": "2026-05-22",
+    "people": [
+      "Hektor",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-05-23",
+    "people": [
+      "Bombonato",
+      "Takata"
+    ],
+    "count": 2
+  },
+  {
+    "date": "2026-05-24",
+    "people": [
+      "Amanda",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  },
+  {
+    "date": "2026-05-25",
+    "people": [
+      "Bombonato",
+      "Hektor",
+      "Takata"
+    ],
+    "count": 3
+  }
+]

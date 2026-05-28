@@ -1,0 +1,337 @@
+[
+  {
+    "monthKey": "2025-01",
+    "totals": {
+      "Takata": 26,
+      "Lily": 13,
+      "Bombonato": 15,
+      "D'Avila": 18,
+      "Caio": 3,
+      "Marjory": 18,
+      "Julia": 10,
+      "Carol": 15,
+      "Thais": 13,
+      "Amanda": 22,
+      "Guilherme": 26,
+      "Hektor": 11,
+      "Marina": 12,
+      "Pedro": 12,
+      "Larissa": 22,
+      "Bernardo": 2
+    },
+    "total": 238
+  },
+  {
+    "monthKey": "2025-02",
+    "totals": {
+      "Takata": 23,
+      "Lily": 11,
+      "Bombonato": 12,
+      "D'Avila": 18,
+      "Caio": 5,
+      "Marjory": 17,
+      "Julia": 9,
+      "Carol": 6,
+      "Thais": 14,
+      "Amanda": 23,
+      "Guilherme": 23,
+      "Hektor": 16,
+      "Marina": 16,
+      "Pedro": 2,
+      "Larissa": 19,
+      "Bernardo": 0
+    },
+    "total": 214
+  },
+  {
+    "monthKey": "2025-03",
+    "totals": {
+      "Takata": 27,
+      "Lily": 9,
+      "Bombonato": 12,
+      "D'Avila": 17,
+      "Caio": 8,
+      "Marjory": 9,
+      "Julia": 6,
+      "Carol": 9,
+      "Thais": 6,
+      "Amanda": 27,
+      "Guilherme": 16,
+      "Hektor": 15,
+      "Marina": 15,
+      "Pedro": 1,
+      "Larissa": 8,
+      "Bernardo": 0
+    },
+    "total": 185
+  },
+  {
+    "monthKey": "2025-04",
+    "totals": {
+      "Takata": 25,
+      "Lily": 10,
+      "Bombonato": 11,
+      "D'Avila": 17,
+      "Caio": 6,
+      "Marjory": 12,
+      "Julia": 8,
+      "Carol": 12,
+      "Thais": 7,
+      "Amanda": 25,
+      "Guilherme": 17,
+      "Hektor": 26,
+      "Marina": 12,
+      "Pedro": 0,
+      "Larissa": 8,
+      "Bernardo": 0
+    },
+    "total": 196
+  },
+  {
+    "monthKey": "2025-05",
+    "totals": {
+      "Takata": 29,
+      "Lily": 9,
+      "Bombonato": 12,
+      "D'Avila": 13,
+      "Caio": 2,
+      "Marjory": 3,
+      "Julia": 9,
+      "Carol": 4,
+      "Thais": 2,
+      "Amanda": 27,
+      "Guilherme": 14,
+      "Hektor": 24,
+      "Marina": 15,
+      "Pedro": 0,
+      "Larissa": 0,
+      "Bernardo": 0
+    },
+    "total": 163
+  },
+  {
+    "monthKey": "2025-06",
+    "totals": {
+      "Takata": 26,
+      "Lily": 10,
+      "Bombonato": 11,
+      "D'Avila": 4,
+      "Caio": 2,
+      "Marjory": 4,
+      "Julia": 1,
+      "Carol": 0,
+      "Thais": 0,
+      "Amanda": 24,
+      "Guilherme": 12,
+      "Hektor": 10,
+      "Marina": 11,
+      "Pedro": 0,
+      "Bernardo": 0
+    },
+    "total": 115
+  },
+  {
+    "monthKey": "2025-07",
+    "totals": {
+      "Takata": 16,
+      "Lily": 4,
+      "Bombonato": 7,
+      "D'Avila": 9,
+      "Caio": 7,
+      "Marjory": 1,
+      "Julia": 0,
+      "Carol": 0,
+      "Thais": 0,
+      "Amanda": 22,
+      "Guilherme": 10,
+      "Hektor": 16,
+      "Marina": 15,
+      "Pedro": 0,
+      "Bernardo": 3
+    },
+    "total": 110
+  },
+  {
+    "monthKey": "2025-08",
+    "totals": {
+      "Takata": 13,
+      "Lily": 12,
+      "Bombonato": 11,
+      "D'Avila": 4,
+      "Caio": 8,
+      "Julia": 0,
+      "Carol": 0,
+      "Thais": 0,
+      "Amanda": 17,
+      "Guilherme": 17,
+      "Hektor": 17,
+      "Marina": 13,
+      "Pedro": 0
+    },
+    "total": 112
+  },
+  {
+    "monthKey": "2025-09",
+    "totals": {
+      "Takata": 26,
+      "Lily": 17,
+      "Bombonato": 7,
+      "D'Avila": 0,
+      "Caio": 0,
+      "Julia": 0,
+      "Carol": 0,
+      "Thais": 0,
+      "Amanda": 24,
+      "Guilherme": 17,
+      "Hektor": 26,
+      "Marina": 10,
+      "Pedro": 1
+    },
+    "total": 128
+  },
+  {
+    "monthKey": "2025-10",
+    "totals": {
+      "Takata": 22,
+      "Lily": 15,
+      "Bombonato": 17,
+      "D'Avila": 0,
+      "Caio": 7,
+      "Julia": 0,
+      "Thais": 0,
+      "Amanda": 18,
+      "Guilherme": 19,
+      "Hektor": 15,
+      "Marina": 11,
+      "Pedro": 10
+    },
+    "total": 134
+  },
+  {
+    "monthKey": "2025-11",
+    "totals": {
+      "Takata": 17,
+      "Lily": 2,
+      "Bombonato": 11,
+      "D'Avila": 8,
+      "Caio": 6,
+      "Julia": 0,
+      "Thais": 1,
+      "Amanda": 15,
+      "Guilherme": 7,
+      "Hektor": 16,
+      "Marina": 12,
+      "Pedro": 9
+    },
+    "total": 104
+  },
+  {
+    "monthKey": "2025-12",
+    "totals": {
+      "Takata": 18,
+      "Lily": 0,
+      "Bombonato": 5,
+      "D'Avila": 0,
+      "Caio": 7,
+      "Julia": 0,
+      "Thais": 0,
+      "Amanda": 18,
+      "Guilherme": 2,
+      "Hektor": 17,
+      "Marina": 12,
+      "Pedro": 16
+    },
+    "total": 95
+  },
+  {
+    "monthKey": "2026-01",
+    "totals": {
+      "Amanda": 22,
+      "Takata": 24,
+      "Hektor": 15,
+      "Pedro": 16,
+      "Marina": 14,
+      "Caio": 12,
+      "Bombonato": 3,
+      "Guilherme": 22,
+      "D'Avila": 3,
+      "Lily": 0,
+      "Julia": 0,
+      "Thais": 2,
+      "Hílary": 3,
+      "Marjory": 2
+    },
+    "total": 138
+  },
+  {
+    "monthKey": "2026-02",
+    "totals": {
+      "Takata": 24,
+      "Guilherme": 27,
+      "Amanda": 22,
+      "Hektor": 15,
+      "Marina": 14,
+      "Caio": 12,
+      "Pedro": 14,
+      "Marjory": 8,
+      "Thais": 2,
+      "D'Avila": 9,
+      "Bombonato": 9,
+      "Hílary": 5,
+      "Julia": 5
+    },
+    "total": 166
+  },
+  {
+    "monthKey": "2026-03",
+    "totals": {
+      "Guilherme": 29,
+      "Hektor": 13,
+      "Amanda": 27,
+      "Caio": 12,
+      "Takata": 28,
+      "Bombonato": 21,
+      "Julia": 2,
+      "Marina": 12,
+      "Pedro": 15,
+      "D'Avila": 16,
+      "Marjory": 12
+    },
+    "total": 187
+  },
+  {
+    "monthKey": "2026-04",
+    "totals": {
+      "Guilherme": 29,
+      "Takata": 28,
+      "Amanda": 27,
+      "Bombonato": 22,
+      "D'Avila": 16,
+      "Pedro": 15,
+      "Hektor": 16,
+      "Marjory": 12,
+      "Marina": 16,
+      "Caio": 17,
+      "Julia": 2,
+      "Hílary": 1
+    },
+    "total": 201
+  },
+  {
+    "monthKey": "2026-05",
+    "totals": {
+      "Marina": 8,
+      "Pedro": 8,
+      "Amanda": 14,
+      "Bombonato": 13,
+      "Caio": 8,
+      "D'Avila": 13,
+      "Guilherme": 11,
+      "Hektor": 17,
+      "Hílary": 2,
+      "Julia": 1,
+      "Takata": 22
+    },
+    "total": 117
+  }
+]
