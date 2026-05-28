@@ -33,13 +33,19 @@ Abre em <http://localhost:3000>.
 
 ## 🔄 Atualizando os dados
 
-Quando o `.txt` for atualizado (novo export do WhatsApp):
+Veja o guia completo em **[docs/UPDATING.md](./docs/UPDATING.md)**. Resumo:
 
-1. Substitua `dashboard/source/chat.txt` pela versão nova
-2. Rode `npm run parse` dentro de `dashboard/`
-3. Os JSONs em `dashboard/data/` serão regenerados (com cache SHA-256 — se o conteúdo não mudou, pula o reparse)
+1. Exporte a conversa do grupo no WhatsApp **sem mídia**
+2. Substitua `dashboard/source/chat.txt` pela versão nova
+3. Rode `npm run parse` dentro de `dashboard/`
+4. Comite `dashboard/source/chat.txt` + `dashboard/data/` e faça `git push`
+5. Vercel detecta o push e faz o deploy automático em ~1 minuto
 
-Em produção (Vercel), o `prebuild` roda o parser automaticamente no deploy.
+O parser tem cache SHA-256 — se o `.txt` não mudou, pula o reparse.
+
+## 🧠 Como o parser funciona
+
+Detalhes técnicos, decisões de design e gotchas em **[docs/SOBRE_O_PARSER.md](./docs/SOBRE_O_PARSER.md)**.
 
 ## 🧱 Arquitetura
 
@@ -66,4 +72,9 @@ ramondino/
 
 ## 📦 Deploy
 
-Hospedado na **Vercel** — push pra `main` dispara build automático. Root directory na Vercel: `dashboard/`.
+Hospedado na **Vercel** em <https://ramondino.vercel.app>. Push pra `main` dispara build automático. Root directory na Vercel: `dashboard/`.
+
+## 📚 Docs
+
+- [docs/UPDATING.md](./docs/UPDATING.md) — exportar do WhatsApp e atualizar os dados
+- [docs/SOBRE_O_PARSER.md](./docs/SOBRE_O_PARSER.md) — como o parser funciona, gotchas e decisões de design
